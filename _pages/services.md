@@ -9,7 +9,7 @@ author_profile: true
 * Decision Support Systems (DSS), 2023-present
 
 ## Guest Associate Editor
-* Special Issue on AI Integration in e-Business for Electronic Commerce Research and Applications (ECRA), 2025-present
+* Special Issue on AI Integration in e-Business for Electronic Commerce Research and Applications (ECRA), 2025-2026
 
 ## Managing Editor
 * Special Issue on Blockchain Technology and Applications of Decision Support Systems Journal, 2022-2024
