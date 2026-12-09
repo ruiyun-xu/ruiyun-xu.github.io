@@ -22,6 +22,8 @@ author_profile: true
 ## Journal Reviewer
 * MIS Quarterly (MISQ)
 * Management Science (MS)
+* Journal of Management Information Systems (JMIS)
+* Journal of the Association for Information Systems (JAIS)
 * Journal of Operations Management (JOM)
 * Production and Operations Management (POM)
 * Decision Support Systems (DSS)
