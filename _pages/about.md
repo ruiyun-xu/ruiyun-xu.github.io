@@ -1,21 +1,27 @@
----
+\---
+
 permalink: /
 title: "About me"
 excerpt: ""
-author_profile: true
-redirect_from: 
-  - /about/
-  - /about.html
----
-Welcome to my personal website! My name is Ruiyun Xu (Rayna) [徐睿沄]. I am an Assistant Professor in the Department of Information Systems and Analytics at the Farmer School of Business, Miami University.
+author\_profile: true
+redirect\_from:
+
+* /about/
+* /about.html
+
+\---
+
+Welcome to my personal website! My name is Ruiyun Xu (Rayna) \[徐睿沄]. I am an Assistant Professor in the Department of Information Systems and Analytics at the Farmer School of Business, Miami University.
 
 ## Research
-My research examines how **artificial intelligence (AI)** can be designed to support complex decision making, and how people adapt when AI becomes an active intermediary in information seeking. This agenda has two complementary streams:
 
-* **AI and FinTech**: developing theory-grounded AI artifacts for high-stakes financial decision problems.
-* **Human-AI Interaction**: studying how generative AI changes search behavior, cognitive demands, and downstream performance.
+My research examines how **artificial intelligence (AI)** can be designed to support complex decision making, and how individuals and organizations adapt as AI increasingly mediates information seeking and decision processes.
 
-**Methods.** Design science, machine learning and natural language processing, large-scale observational data, and randomized experiments.
+**Research Interests:** Artificial Intelligence · FinTech · Human-AI Interaction · Design Science
 
-## Honors & Awards
+**Methods:** Agentic AI design, machine learning and natural language processing, randomized experiments, large-scale observational data analysis, and design science research.
+
+## Honors \& Awards
+
 * Jack and Pat Gifford Junior Faculty Teaching Innovation Award
+
